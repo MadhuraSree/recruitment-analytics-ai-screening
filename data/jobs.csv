@@ -1,0 +1,9 @@
+job_id,job_title,department,location,open_positions
+101,Data Analyst,Analytics,Hyderabad,4
+102,Software Engineer,Engineering,Hyderabad,6
+103,HR Executive,Human Resources,Bengaluru,3
+104,Product Associate,Product,Hyderabad,4
+105,Business Development Executive,Sales,Pune,5
+106,QA Engineer,Engineering,Bengaluru,4
+107,Customer Success Associate,Customer Success,Hyderabad,3
+108,Data Engineer,Analytics,Pune,4

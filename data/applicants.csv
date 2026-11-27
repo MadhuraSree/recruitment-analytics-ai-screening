@@ -1,0 +1,602 @@
+applicant_id,job_id,candidate_name,application_date,source,ai_screening_score,status,hire_date,offer_made,offer_accepted
+1,102,Candidate_0001,2025-01-13,Company Website,75.0,Shortlisted,,0,0
+2,102,Candidate_0002,2025-10-07,LinkedIn,65.0,Interview,,0,0
+3,104,Candidate_0003,2025-04-30,Company Website,78.0,Applied,,0,0
+4,107,Candidate_0004,2025-04-23,Company Website,92.0,Interview,,0,0
+5,107,Candidate_0005,2025-06-24,Indeed,64.0,Shortlisted,,0,0
+6,102,Candidate_0006,2025-02-17,Naukri,64.0,Interview,,0,0
+7,105,Candidate_0007,2025-01-23,LinkedIn,93.0,Offered,,1,0
+8,106,Candidate_0008,2025-10-23,,80.0,Applied,,0,0
+9,105,Candidate_0009,2025-02-10,Indeed,60.0,Rejected,,0,0
+10,108,Candidate_0010,2025-07-06,Indeed,76.0,Interview,,0,0
+11,102,Candidate_0011,2025-03-29,Referral,60.0,Interview,,0,0
+12,105,Candidate_0012,2025-10-13,LinkedIn,60.0,Interview,,0,0
+13,104,Candidate_0013,2025-01-17,Company Website,71.0,Interview,,0,0
+14,106,Candidate_0014,2025-04-19,Referral,37.0,Offered,,1,0
+15,103,Candidate_0015,2025-05-07,Naukri,40.0,Rejected,,0,0
+16,107,Candidate_0016,2025-10-26,Company Website,59.0,Shortlisted,,0,0
+17,108,Candidate_0017,2025-02-16,Company Website,51.0,Rejected,,0,0
+18,107,Candidate_0018,2025-02-02,Naukri,73.0,Offered,,1,0
+19,101,Candidate_0019,2025-02-28,Indeed,53.0,Rejected,,0,0
+20,102,Candidate_0020,2025-05-31,Indeed,,Hired,2025-08-13,0,1
+21,103,Candidate_0021,2025-09-17,Naukri,91.0,Rejected,,0,0
+22,104,Candidate_0022,2025-03-20,Naukri,64.0,Shortlisted,,0,0
+23,101,Candidate_0023,2025-06-15,Indeed,69.0,Shortlisted,,0,0
+24,105,Candidate_0024,2025-05-03,LinkedIn,45.0,Rejected,,0,0
+25,108,Candidate_0025,2025-02-05,Company Website,59.0,Rejected,,0,0
+26,108,Candidate_0026,2025-10-09,Referral,69.0,Offered,,0,0
+27,104,Candidate_0027,2025-06-09,Referral,49.0,Rejected,,0,0
+28,108,Candidate_0028,2025-03-03,LinkedIn,74.0,Applied,,0,0
+29,104,Candidate_0029,2025-04-23,Company Website,58.0,Rejected,,0,0
+30,102,Candidate_0030,2025-01-17,Company Website,63.0,Applied,,0,0
+31,105,Candidate_0031,2025-09-06,Naukri,58.0,Shortlisted,,0,0
+32,108,Candidate_0032,2025-05-05,LinkedIn,97.0,Hired,2025-05-29,1,1
+33,106,Candidate_0033,2025-08-05,LinkedIn,67.0,Rejected,,0,0
+34,101,Candidate_0034,2025-07-26,Company Website,51.0,Rejected,,0,0
+35,104,Candidate_0035,2025-04-08,Company Website,81.0,Shortlisted,,0,0
+36,105,Candidate_0036,2025-08-25,Naukri,48.0,Rejected,,0,0
+37,102,Candidate_0037,2025-01-26,LinkedIn,71.0,Offered,,0,0
+38,104,Candidate_0038,2025-03-27,LinkedIn,36.0,Rejected,,0,0
+39,103,Candidate_0039,2025-07-14,Referral,46.0,Offered,,1,0
+40,108,Candidate_0040,2025-03-21,LinkedIn,71.0,Shortlisted,,0,0
+41,101,Candidate_0041,2025-06-10,Naukri,79.0,Offered,,1,0
+42,102,Candidate_0042,2025-04-06,Company Website,70.0,Applied,,0,0
+43,107,Candidate_0043,2025-03-03,Naukri,66.0,Offered,,1,0
+44,102,Candidate_0044,2025-08-03,Indeed,63.0,Rejected,,0,0
+45,104,Candidate_0045,2025-06-10,Indeed,44.0,Offered,,1,0
+46,102,Candidate_0046,2025-01-05,LinkedIn,56.0,Rejected,,0,0
+47,104,Candidate_0047,2025-09-17,Company Website,60.0,Rejected,,0,0
+48,106,Candidate_0048,2025-05-26,Indeed,84.0,Rejected,,0,0
+49,101,Candidate_0049,2025-10-11,LinkedIn,73.0,Hired,2025-11-14,0,1
+50,103,Candidate_0050,2025-05-20,Indeed,39.0,Shortlisted,,0,0
+51,104,Candidate_0051,2025-05-16,LinkedIn,73.0,Shortlisted,,0,0
+52,102,Candidate_0052,2025-08-05,Indeed,61.0,Applied,,0,0
+53,103,Candidate_0053,2025-05-15,Naukri,57.0,Hired,2025-06-29,1,1
+54,102,Candidate_0054,2025-03-18,Naukri,77.0,Rejected,,0,0
+55,103,Candidate_0055,2025-08-09,LinkedIn,84.0,Interview,,0,0
+56,106,Candidate_0056,2025-04-18,Naukri,82.0,Hired,2025-06-24,0,1
+57,107,Candidate_0057,2025-03-21,Company Website,54.0,Shortlisted,,0,0
+58,103,Candidate_0058,2025-07-31,Referral,63.0,Rejected,,0,0
+59,104,Candidate_0059,2025-05-17,LinkedIn,73.0,Hired,2025-07-29,0,1
+60,104,Candidate_0060,2025-04-13,Company Website,83.0,Offered,,1,0
+61,104,Candidate_0061,2025-07-24,Indeed,60.0,Rejected,,0,0
+62,106,Candidate_0062,2025-09-18,Indeed,65.0,Rejected,,0,0
+63,101,Candidate_0063,2025-03-01,Indeed,50.0,Interview,,0,0
+64,101,Candidate_0064,2025-02-25,Indeed,48.0,Interview,,0,0
+65,107,Candidate_0065,2025-09-19,Indeed,81.0,Rejected,,0,0
+66,101,Candidate_0066,2025-08-12,Company Website,89.0,Rejected,,0,0
+67,106,Candidate_0067,2025-08-09,Indeed,66.0,Hired,2025-10-05,1,1
+68,102,Candidate_0068,2025-06-03,Indeed,84.0,Hired,2025-07-16,1,1
+69,104,Candidate_0069,2025-08-04,Company Website,73.0,Interview,,0,0
+70,105,Candidate_0070,2025-07-27,Indeed,57.0,Applied,,0,0
+71,104,Candidate_0071,2025-08-09,Referral,73.0,Hired,2025-09-25,1,1
+72,104,Candidate_0072,2025-09-19,Company Website,92.0,Rejected,,0,0
+73,102,Candidate_0073,2025-05-26,Company Website,67.0,Hired,2025-06-18,1,1
+74,104,Candidate_0074,2025-04-12,Referral,93.0,Shortlisted,,0,0
+75,102,Candidate_0075,2025-08-22,Referral,26.0,Rejected,,0,0
+76,108,Candidate_0076,2025-07-24,LinkedIn,81.0,Hired,2025-10-07,0,1
+77,104,Candidate_0077,2025-04-01,Naukri,69.0,Hired,2025-04-22,1,1
+78,102,Candidate_0078,2025-08-22,Naukri,63.0,Rejected,,0,0
+79,106,Candidate_0079,2025-08-15,Naukri,69.0,Hired,2025-09-29,1,1
+80,103,Candidate_0080,2025-09-01,Indeed,36.0,Rejected,,0,0
+81,108,Candidate_0081,2025-05-03,Indeed,64.0,Applied,,0,0
+82,104,Candidate_0082,2025-05-20,Company Website,73.0,Rejected,,0,0
+83,103,Candidate_0083,2025-04-29,Company Website,91.0,Shortlisted,,0,0
+84,102,Candidate_0084,2025-08-01,LinkedIn,59.0,Rejected,,0,0
+85,104,Candidate_0085,2025-08-04,LinkedIn,55.0,Rejected,,0,0
+86,107,Candidate_0086,2025-09-02,Referral,59.0,Interview,,0,0
+87,107,Candidate_0087,2025-10-03,Company Website,82.0,Offered,,1,0
+88,105,Candidate_0088,2025-08-12,Referral,73.0,Interview,,0,0
+89,103,Candidate_0089,2025-08-28,LinkedIn,59.0,Rejected,,0,0
+90,107,Candidate_0090,2025-10-16,Referral,76.0,Shortlisted,,0,0
+91,103,Candidate_0091,2025-08-25,Company Website,69.0,Interview,,0,0
+92,108,Candidate_0092,2025-06-17,Referral,83.0,Rejected,,0,0
+93,105,Candidate_0093,2025-02-11,Indeed,56.0,Rejected,,0,0
+94,104,Candidate_0094,2025-02-05,LinkedIn,62.0,Rejected,,0,0
+95,104,Candidate_0095,2025-04-13,Company Website,61.0,Rejected,,0,0
+96,108,Candidate_0096,2025-02-28,Indeed,44.0,Shortlisted,,0,0
+97,106,Candidate_0097,2025-03-27,LinkedIn,72.0,Rejected,,0,0
+98,103,Candidate_0098,2025-06-09,Indeed,72.0,Applied,,0,0
+99,107,Candidate_0099,2025-07-23,Naukri,68.0,Shortlisted,,0,0
+100,104,Candidate_0100,2025-02-22,Naukri,64.0,Interview,,0,0
+101,102,Candidate_0101,2025-10-17,Indeed,45.0,Interview,,0,0
+102,102,Candidate_0102,2025-09-17,Referral,61.0,Applied,,0,0
+103,108,Candidate_0103,2025-02-24,Company Website,62.0,Offered,,1,0
+104,105,Candidate_0104,2025-10-03,Naukri,55.0,Rejected,,0,0
+105,105,Candidate_0105,2025-06-15,Indeed,65.0,Rejected,,0,0
+106,108,Candidate_0106,2025-05-05,Referral,74.0,Offered,,1,0
+107,108,Candidate_0107,2025-06-16,Indeed,98.0,Interview,,0,0
+108,105,Candidate_0108,2025-05-22,LinkedIn,70.0,Offered,,1,0
+109,107,Candidate_0109,2025-09-08,Referral,72.0,Shortlisted,,0,0
+110,108,Candidate_0110,2025-08-18,Company Website,66.0,Shortlisted,,0,0
+111,107,Candidate_0111,2025-05-05,Naukri,37.0,Rejected,,0,0
+112,106,Candidate_0112,2025-08-06,Referral,67.0,Offered,,1,0
+113,105,Candidate_0113,2025-04-29,LinkedIn,68.0,Shortlisted,,0,0
+114,103,Candidate_0114,2025-04-09,Naukri,99.0,Offered,,0,0
+115,105,Candidate_0115,2025-02-21,Company Website,64.0,Interview,,0,0
+116,105,Candidate_0116,2025-01-08,LinkedIn,72.0,Shortlisted,,0,0
+117,101,Candidate_0117,2025-10-11,Referral,67.0,Rejected,,0,0
+118,102,Candidate_0118,2025-01-07,Indeed,49.0,Rejected,,0,0
+119,103,Candidate_0119,2025-01-27,LinkedIn,86.0,Rejected,,0,0
+120,107,Candidate_0120,2025-09-09,Company Website,80.0,Hired,2025-10-06,0,1
+121,105,Candidate_0121,2025-02-13,Referral,80.0,Shortlisted,,0,0
+122,104,Candidate_0122,2025-09-25,Naukri,53.0,Rejected,,0,0
+123,107,Candidate_0123,2025-06-06,LinkedIn,90.0,Shortlisted,,0,0
+124,104,Candidate_0124,2025-04-19,Company Website,45.0,Applied,,0,0
+125,103,Candidate_0125,2025-10-10,Referral,77.0,Applied,,0,0
+126,108,Candidate_0126,2025-05-30,Referral,99.0,Interview,,0,0
+127,102,Candidate_0127,2025-04-30,Naukri,52.0,Rejected,,0,0
+128,104,Candidate_0128,2025-08-06,Company Website,58.0,Shortlisted,,0,0
+129,105,Candidate_0129,2025-03-14,Indeed,69.0,Shortlisted,,0,0
+130,105,Candidate_0130,2025-08-13,Referral,59.0,Rejected,,0,0
+131,105,Candidate_0131,2025-09-14,Referral,43.0,Hired,2025-10-04,0,1
+132,105,Candidate_0132,2025-01-14,Naukri,69.0,Rejected,,0,0
+133,101,Candidate_0133,2025-05-18,Referral,51.0,Rejected,,0,0
+134,108,Candidate_0134,2025-05-23,Referral,75.0,Offered,,0,0
+135,108,Candidate_0135,2025-06-28,Company Website,53.0,Interview,,0,0
+136,106,Candidate_0136,2025-07-30,Naukri,92.0,Interview,,0,0
+137,101,Candidate_0137,2025-08-21,Referral,55.0,Interview,,0,0
+138,101,Candidate_0138,2025-10-05,Naukri,62.0,Applied,,0,0
+139,106,Candidate_0139,2025-09-13,Indeed,81.0,Rejected,,0,0
+140,103,Candidate_0140,2025-05-28,LinkedIn,48.0,Rejected,,0,0
+141,104,Candidate_0141,2025-03-23,Referral,71.0,Applied,,0,0
+142,102,Candidate_0142,2025-04-26,LinkedIn,88.0,Rejected,,0,0
+143,103,Candidate_0143,2025-09-13,Indeed,42.0,Interview,,0,0
+144,107,Candidate_0144,2025-09-05,Naukri,70.0,Shortlisted,,0,0
+145,103,Candidate_0145,2025-07-16,Company Website,72.0,Offered,,0,0
+146,105,Candidate_0146,2025-08-01,LinkedIn,80.0,Rejected,,0,0
+147,105,Candidate_0147,2025-06-02,Referral,48.0,Rejected,,0,0
+148,103,Candidate_0148,2025-08-17,Naukri,46.0,Interview,,0,0
+149,107,Candidate_0149,2025-08-22,Company Website,76.0,Rejected,,0,0
+150,107,Candidate_0150,2025-04-30,Referral,72.0,Interview,,0,0
+151,107,Candidate_0151,2025-07-17,Company Website,72.0,Rejected,,0,0
+152,108,Candidate_0152,2025-01-19,LinkedIn,73.0,Rejected,,0,0
+153,108,Candidate_0153,2025-02-21,Referral,57.0,Hired,2025-03-20,0,1
+154,103,Candidate_0154,2025-02-08,Naukri,71.0,Rejected,,0,0
+155,107,Candidate_0155,2025-02-11,Referral,72.0,Rejected,,0,0
+156,106,Candidate_0156,2025-09-07,LinkedIn,56.0,Applied,,0,0
+157,104,Candidate_0157,2025-05-28,LinkedIn,97.0,Hired,2025-06-21,1,1
+158,105,Candidate_0158,2025-01-15,Indeed,75.0,Rejected,,0,0
+159,106,Candidate_0159,2025-08-09,Company Website,48.0,Rejected,,0,0
+160,103,Candidate_0160,2025-03-31,Company Website,78.0,Rejected,,0,0
+161,108,Candidate_0161,2025-10-26,Referral,52.0,Rejected,,0,0
+162,105,Candidate_0162,2025-01-05,Naukri,80.0,Interview,,0,0
+163,103,Candidate_0163,2025-02-07,Indeed,86.0,Interview,,0,0
+164,107,Candidate_0164,2025-05-09,Referral,54.0,Interview,,0,0
+165,102,Candidate_0165,2025-05-02,Indeed,83.0,Interview,,0,0
+166,101,Candidate_0166,2025-07-22,LinkedIn,74.0,Offered,,0,0
+167,108,Candidate_0167,2025-05-27,Indeed,81.0,Shortlisted,,0,0
+168,104,Candidate_0168,2025-04-08,Company Website,98.0,Hired,2025-06-14,1,1
+169,101,Candidate_0169,2025-06-08,Indeed,64.0,Applied,,0,0
+170,103,Candidate_0170,2025-02-16,Company Website,55.0,Interview,,0,0
+171,104,Candidate_0171,2025-03-09,Naukri,53.0,Rejected,,0,0
+172,105,Candidate_0172,2025-03-26,Indeed,54.0,Rejected,,0,0
+173,106,Candidate_0173,2025-02-28,Company Website,66.0,Applied,,0,0
+174,107,Candidate_0174,2025-10-13,Indeed,73.0,Rejected,,0,0
+175,102,Candidate_0175,2025-08-21,Referral,72.0,Hired,2025-10-15,0,1
+176,106,Candidate_0176,2025-02-25,Naukri,81.0,Interview,,0,0
+177,106,Candidate_0177,2025-04-24,Indeed,68.0,Hired,2025-06-25,1,1
+178,102,Candidate_0178,2025-03-13,Referral,91.0,Applied,,0,0
+179,102,Candidate_0179,2025-02-19,Referral,63.0,Rejected,,0,0
+180,106,Candidate_0180,2025-10-04,Referral,99.0,Hired,2025-12-17,1,1
+181,108,Candidate_0181,2025-07-28,Indeed,78.0,Interview,,0,0
+182,104,Candidate_0182,2025-08-16,Indeed,54.0,Shortlisted,,0,0
+183,102,Candidate_0183,2025-07-08,LinkedIn,50.0,Rejected,,0,0
+184,107,Candidate_0184,2025-05-22,Referral,75.0,Shortlisted,,0,0
+185,102,Candidate_0185,2025-04-19,LinkedIn,64.0,Rejected,,0,0
+186,106,Candidate_0186,2025-05-05,LinkedIn,79.0,Rejected,,0,0
+187,104,Candidate_0187,2025-04-21,Company Website,75.0,Shortlisted,,0,0
+188,101,Candidate_0188,2025-05-22,Company Website,66.0,Shortlisted,,0,0
+189,105,Candidate_0189,2025-03-31,LinkedIn,54.0,Rejected,,0,0
+190,106,Candidate_0190,2025-05-02,Indeed,43.0,Applied,,0,0
+191,101,Candidate_0191,2025-03-06,LinkedIn,60.0,Rejected,,0,0
+192,108,Candidate_0192,2025-08-18,Referral,81.0,Offered,,1,0
+193,101,Candidate_0193,2025-09-24,Referral,71.0,Hired,2025-10-15,0,1
+194,107,Candidate_0194,2025-02-25,LinkedIn,48.0,Rejected,,0,0
+195,106,Candidate_0195,2025-03-17,Naukri,70.0,Interview,,0,0
+196,106,Candidate_0196,2025-07-15,Naukri,74.0,Offered,,1,0
+197,102,Candidate_0197,2025-02-28,Naukri,53.0,Rejected,,0,0
+198,104,Candidate_0198,2025-08-09,Indeed,70.0,Shortlisted,,0,0
+199,108,Candidate_0199,2025-07-24,Referral,68.0,Shortlisted,,0,0
+200,106,Candidate_0200,2025-05-11,Referral,49.0,Shortlisted,,0,0
+201,102,Candidate_0201,2025-02-16,LinkedIn,73.0,Shortlisted,,0,0
+202,106,Candidate_0202,2025-03-08,Naukri,76.0,Offered,,1,0
+203,102,Candidate_0203,2025-07-30,LinkedIn,85.0,Hired,2025-09-13,0,1
+204,105,Candidate_0204,2025-06-30,Referral,84.0,Offered,,1,0
+205,102,Candidate_0205,2025-06-29,Indeed,45.0,Offered,,1,0
+206,107,Candidate_0206,2025-10-15,Naukri,52.0,Rejected,,0,0
+207,101,Candidate_0207,2025-05-17,Indeed,76.0,Interview,,0,0
+208,106,Candidate_0208,2025-06-29,Referral,76.0,Rejected,,0,0
+209,102,Candidate_0209,2025-03-14,Naukri,76.0,Rejected,,0,0
+210,104,Candidate_0210,2025-07-12,Indeed,99.0,Interview,,0,0
+211,106,Candidate_0211,2025-10-18,Company Website,77.0,Rejected,,0,0
+212,101,Candidate_0212,2025-02-11,Referral,86.0,Hired,2025-04-08,1,1
+213,104,Candidate_0213,2025-09-20,Naukri,83.0,Offered,,1,0
+214,105,Candidate_0214,2025-01-24,LinkedIn,78.0,Rejected,,0,0
+215,104,Candidate_0215,2025-06-04,Indeed,62.0,Rejected,,0,0
+216,105,Candidate_0216,2025-06-17,Company Website,80.0,Offered,,1,0
+217,104,Candidate_0217,2025-09-14,LinkedIn,55.0,Rejected,,0,0
+218,107,Candidate_0218,2025-01-22,Indeed,64.0,Hired,2025-04-05,1,1
+219,107,Candidate_0219,2025-08-02,Company Website,60.0,Offered,,0,0
+220,108,Candidate_0220,2025-07-05,Referral,69.0,Rejected,,0,0
+221,107,Candidate_0221,2025-09-26,Indeed,99.0,Rejected,,0,0
+222,104,Candidate_0222,2025-06-20,LinkedIn,38.0,Applied,,0,0
+223,104,Candidate_0223,2025-06-28,Company Website,78.0,Rejected,,0,0
+224,104,Candidate_0224,2025-02-22,Naukri,42.0,Shortlisted,,0,0
+225,103,Candidate_0225,2025-02-08,Referral,60.0,Rejected,,0,0
+226,108,Candidate_0226,2025-10-17,Indeed,85.0,Rejected,,0,0
+227,103,Candidate_0227,2025-08-14,Indeed,69.0,Interview,,0,0
+228,101,Candidate_0228,2025-06-30,LinkedIn,50.0,Interview,,0,0
+229,101,Candidate_0229,2025-07-08,LinkedIn,56.0,Applied,,0,0
+230,107,Candidate_0230,2025-08-25,LinkedIn,78.0,Rejected,,0,0
+231,108,Candidate_0231,2025-10-20,Naukri,56.0,Interview,,0,0
+232,103,Candidate_0232,2025-02-01,LinkedIn,71.0,Rejected,,0,0
+233,103,Candidate_0233,2025-01-21,Naukri,68.0,Interview,,0,0
+234,103,Candidate_0234,2025-07-06,Indeed,57.0,Interview,,0,0
+235,101,Candidate_0235,2025-06-21,Referral,99.0,Shortlisted,,0,0
+236,105,Candidate_0236,2025-05-10,Company Website,78.0,Hired,2025-07-22,1,1
+237,103,Candidate_0237,2025-06-29,Referral,35.0,Rejected,,0,0
+238,103,Candidate_0238,2025-02-13,Indeed,70.0,Interview,,0,0
+239,103,Candidate_0239,2025-09-27,Indeed,57.0,Rejected,,0,0
+240,101,Candidate_0240,2025-07-05,Referral,81.0,Rejected,,0,0
+241,104,Candidate_0241,2025-04-26,Indeed,55.0,Shortlisted,,0,0
+242,102,Candidate_0242,2025-09-17,LinkedIn,66.0,Rejected,,0,0
+243,106,Candidate_0243,2025-03-09,Company Website,76.0,Shortlisted,,0,0
+244,103,Candidate_0244,2025-08-13,Company Website,81.0,Interview,,0,0
+245,108,Candidate_0245,2025-05-26,Naukri,48.0,Rejected,,0,0
+246,104,Candidate_0246,2025-06-08,Indeed,62.0,Rejected,,0,0
+247,108,Candidate_0247,2025-08-25,Naukri,60.0,Rejected,,0,0
+248,107,Candidate_0248,2025-03-24,Indeed,57.0,Rejected,,0,0
+249,101,Candidate_0249,2025-09-04,Naukri,96.0,Hired,2025-11-06,0,1
+250,105,Candidate_0250,2025-02-12,Company Website,74.0,Interview,,0,0
+251,107,Candidate_0251,2025-02-16,Referral,47.0,Shortlisted,,0,0
+252,106,Candidate_0252,2025-01-14,Company Website,82.0,Offered,,1,0
+253,102,Candidate_0253,2025-07-11,Indeed,99.0,Interview,,0,0
+254,103,Candidate_0254,2025-03-12,Company Website,84.0,Rejected,,0,0
+255,108,Candidate_0255,2025-08-18,Indeed,43.0,Rejected,,0,0
+256,104,Candidate_0256,2025-03-18,Referral,60.0,Rejected,,0,0
+257,102,Candidate_0257,2025-05-28,Company Website,88.0,Shortlisted,,0,0
+258,107,Candidate_0258,2025-08-23,Naukri,56.0,Rejected,,0,0
+259,101,Candidate_0259,2025-09-21,LinkedIn,75.0,Hired,2025-11-05,1,1
+260,104,Candidate_0260,2025-10-20,Indeed,80.0,Hired,2025-12-10,1,1
+261,101,Candidate_0261,2025-07-19,Referral,53.0,Applied,,0,0
+262,106,Candidate_0262,2025-05-10,Indeed,67.0,Interview,,0,0
+263,104,Candidate_0263,2025-02-23,Company Website,20.0,Rejected,,0,0
+264,101,Candidate_0264,2025-06-30,Referral,51.0,Rejected,,0,0
+265,108,Candidate_0265,2025-04-04,Referral,63.0,Applied,,0,0
+266,101,Candidate_0266,2025-05-31,Indeed,48.0,Rejected,,0,0
+267,105,Candidate_0267,2025-09-21,LinkedIn,94.0,Hired,2025-10-25,0,1
+268,104,Candidate_0268,2025-05-27,Indeed,45.0,Rejected,,0,0
+269,105,Candidate_0269,2025-03-05,Referral,60.0,Hired,2025-05-09,0,1
+270,107,Candidate_0270,2025-06-23,Indeed,70.0,Offered,,0,0
+271,105,Candidate_0271,2025-02-12,Naukri,91.0,Shortlisted,,0,0
+272,103,Candidate_0272,2025-10-07,Indeed,45.0,Applied,,0,0
+273,105,Candidate_0273,2025-06-06,Referral,86.0,Hired,2025-08-07,1,1
+274,101,Candidate_0274,2025-06-30,LinkedIn,68.0,Interview,,0,0
+275,102,Candidate_0275,2025-07-27,Company Website,52.0,Rejected,,0,0
+276,101,Candidate_0276,2025-03-15,Company Website,75.0,Hired,2025-04-04,1,1
+277,106,Candidate_0277,2025-07-05,Company Website,71.0,Offered,,1,0
+278,106,Candidate_0278,2025-07-10,Company Website,58.0,Applied,,0,0
+279,106,Candidate_0279,2025-07-23,LinkedIn,69.0,Interview,,0,0
+280,103,Candidate_0280,2025-09-13,Indeed,61.0,Rejected,,0,0
+281,105,Candidate_0281,2025-08-17,Company Website,69.0,Hired,2025-10-05,1,1
+282,102,Candidate_0282,2025-08-20,Indeed,78.0,Hired,2025-10-28,1,1
+283,102,Candidate_0283,2025-10-09,Company Website,93.0,Rejected,,0,0
+284,106,Candidate_0284,2025-09-18,Company Website,48.0,Rejected,,0,0
+285,104,Candidate_0285,2025-09-10,Naukri,99.0,Hired,2025-10-27,1,1
+286,102,Candidate_0286,2025-02-03,Referral,36.0,Rejected,,0,0
+287,107,Candidate_0287,2025-07-29,Indeed,65.0,Applied,,0,0
+288,102,Candidate_0288,2025-08-19,Naukri,77.0,Offered,,1,0
+289,103,Candidate_0289,2025-03-08,LinkedIn,72.0,Rejected,,0,0
+290,103,Candidate_0290,2025-06-05,Company Website,58.0,Interview,,0,0
+291,106,Candidate_0291,2025-09-23,Company Website,64.0,Rejected,,0,0
+292,105,Candidate_0292,2025-03-06,Naukri,60.0,Rejected,,0,0
+293,103,Candidate_0293,2025-10-25,Naukri,58.0,Rejected,,0,0
+294,106,Candidate_0294,2025-10-16,LinkedIn,81.0,Rejected,,0,0
+295,105,Candidate_0295,2025-04-18,LinkedIn,73.0,Interview,,0,0
+296,108,Candidate_0296,2025-10-07,Company Website,56.0,Rejected,,0,0
+297,107,Candidate_0297,2025-06-02,Referral,82.0,Hired,2025-07-18,1,1
+298,104,Candidate_0298,2025-06-24,Indeed,72.0,Interview,,0,0
+299,106,Candidate_0299,2025-07-24,LinkedIn,81.0,Interview,,0,0
+300,106,Candidate_0300,2025-05-04,Company Website,78.0,Interview,,0,0
+301,102,Candidate_0301,2025-01-26,Referral,54.0,Offered,,1,0
+302,103,Candidate_0302,2025-06-17,Company Website,59.0,Rejected,,0,0
+303,108,Candidate_0303,2025-09-21,LinkedIn,79.0,Rejected,,0,0
+304,102,Candidate_0304,2025-07-21,Naukri,77.0,Rejected,,0,0
+305,106,Candidate_0305,2025-01-25,Referral,67.0,Offered,,1,0
+306,101,Candidate_0306,2025-02-25,Indeed,69.0,Rejected,,0,0
+307,107,Candidate_0307,2025-07-07,Naukri,88.0,Shortlisted,,0,0
+308,104,Candidate_0308,2025-07-05,Naukri,58.0,Applied,,0,0
+309,108,Candidate_0309,2025-10-09,Naukri,76.0,Rejected,,0,0
+310,102,Candidate_0310,2025-03-07,Indeed,64.0,Offered,,1,0
+311,106,Candidate_0311,2025-03-15,LinkedIn,64.0,Rejected,,0,0
+312,101,Candidate_0312,2025-01-20,Naukri,85.0,Interview,,0,0
+313,108,Candidate_0313,2025-03-18,Naukri,81.0,Offered,,1,0
+314,107,Candidate_0314,2025-06-03,Naukri,81.0,Offered,,1,0
+315,105,Candidate_0315,2025-09-01,LinkedIn,88.0,Interview,,0,0
+316,107,Candidate_0316,2025-10-26,LinkedIn,68.0,Rejected,,0,0
+317,108,Candidate_0317,2025-05-16,Naukri,78.0,Rejected,,0,0
+318,104,Candidate_0318,2025-01-27,Naukri,63.0,Shortlisted,,0,0
+319,107,Candidate_0319,2025-03-17,Naukri,73.0,Shortlisted,,0,0
+320,102,Candidate_0320,2025-04-08,Referral,65.0,Interview,,0,0
+321,104,Candidate_0321,2025-07-30,LinkedIn,69.0,Hired,2025-10-11,1,1
+322,104,Candidate_0322,2025-10-15,Indeed,77.0,Hired,2025-11-26,0,1
+323,108,Candidate_0323,2025-09-30,Indeed,54.0,Interview,,0,0
+324,108,Candidate_0324,2025-04-09,Company Website,99.0,Interview,,0,0
+325,105,Candidate_0325,2025-05-28,Indeed,51.0,Rejected,,0,0
+326,108,Candidate_0326,2025-06-28,Indeed,48.0,Rejected,,0,0
+327,105,Candidate_0327,2025-03-04,Indeed,86.0,Offered,,0,0
+328,103,Candidate_0328,2025-05-29,Indeed,80.0,Rejected,,0,0
+329,108,Candidate_0329,2025-05-12,Naukri,77.0,Shortlisted,,0,0
+330,105,Candidate_0330,2025-10-15,Naukri,78.0,Shortlisted,,0,0
+331,104,Candidate_0331,2025-05-05,Company Website,67.0,Rejected,,0,0
+332,101,Candidate_0332,2025-02-21,Company Website,53.0,Rejected,,0,0
+333,101,Candidate_0333,2025-10-09,Referral,69.0,Shortlisted,,0,0
+334,108,Candidate_0334,2025-04-13,LinkedIn,57.0,Interview,,0,0
+335,102,Candidate_0335,2025-10-21,Referral,83.0,Hired,2025-11-19,0,1
+336,103,Candidate_0336,2025-01-19,Company Website,65.0,Interview,,0,0
+337,105,Candidate_0337,2025-01-20,Indeed,54.0,Rejected,,0,0
+338,105,Candidate_0338,2025-08-21,Company Website,62.0,Rejected,,0,0
+339,108,Candidate_0339,2025-05-20,Company Website,74.0,Shortlisted,,0,0
+340,108,Candidate_0340,2025-05-12,Indeed,58.0,Applied,,0,0
+341,105,Candidate_0341,2025-10-18,Naukri,54.0,Shortlisted,,0,0
+342,107,Candidate_0342,2025-08-07,LinkedIn,71.0,Shortlisted,,0,0
+343,103,Candidate_0343,2025-03-13,Indeed,71.0,Rejected,,0,0
+344,107,Candidate_0344,2025-05-01,Indeed,59.0,Interview,,0,0
+345,101,Candidate_0345,2025-05-14,LinkedIn,60.0,Rejected,,0,0
+346,108,Candidate_0346,2025-06-07,Indeed,71.0,Hired,2025-08-13,1,1
+347,105,Candidate_0347,2025-07-08,Company Website,44.0,Shortlisted,,0,0
+348,108,Candidate_0348,2025-03-20,Referral,45.0,Rejected,,0,0
+349,108,Candidate_0349,2025-10-03,Company Website,56.0,Rejected,,0,0
+350,102,Candidate_0350,2025-09-27,Naukri,64.0,Rejected,,0,0
+351,102,Candidate_0351,2025-02-01,Naukri,72.0,Rejected,,0,0
+352,103,Candidate_0352,2025-03-26,Company Website,91.0,Offered,,1,0
+353,108,Candidate_0353,2025-02-16,Referral,81.0,Interview,,0,0
+354,103,Candidate_0354,2025-09-20,Referral,65.0,Offered,,1,0
+355,105,Candidate_0355,2025-01-12,Company Website,67.0,Rejected,,0,0
+356,102,Candidate_0356,2025-01-24,LinkedIn,51.0,Rejected,,0,0
+357,102,Candidate_0357,2025-08-30,Company Website,67.0,Interview,,0,0
+358,107,Candidate_0358,2025-07-11,Referral,63.0,Offered,,1,0
+359,103,Candidate_0359,2025-06-28,Naukri,73.0,Rejected,,0,0
+360,103,Candidate_0360,2025-04-25,Referral,54.0,Rejected,,0,0
+361,107,Candidate_0361,2025-09-30,Referral,76.0,Shortlisted,,0,0
+362,106,Candidate_0362,2025-03-21,LinkedIn,92.0,Rejected,,0,0
+363,101,Candidate_0363,2025-08-03,Company Website,66.0,Rejected,,0,0
+364,104,Candidate_0364,2025-02-04,Naukri,74.0,Applied,,0,0
+365,101,Candidate_0365,2025-05-06,Naukri,79.0,Interview,,0,0
+366,104,Candidate_0366,2025-01-29,Naukri,61.0,Rejected,,0,0
+367,106,Candidate_0367,2025-10-23,Indeed,71.0,Hired,2025-11-25,0,1
+368,104,Candidate_0368,2025-07-31,Naukri,68.0,Applied,,0,0
+369,103,Candidate_0369,2025-08-07,Indeed,69.0,Applied,,0,0
+370,107,Candidate_0370,2025-09-26,Referral,55.0,Hired,2025-11-02,1,1
+371,108,Candidate_0371,2025-05-04,Company Website,68.0,Interview,,0,0
+372,108,Candidate_0372,2025-01-30,Naukri,75.0,Rejected,,0,0
+373,103,Candidate_0373,2025-07-18,LinkedIn,91.0,Interview,,0,0
+374,108,Candidate_0374,2025-07-09,Indeed,83.0,Hired,2025-07-30,1,1
+375,101,Candidate_0375,2025-02-07,Naukri,99.0,Hired,2025-04-08,1,1
+376,104,Candidate_0376,2025-06-20,Company Website,55.0,Rejected,,0,0
+377,102,Candidate_0377,2025-09-03,Referral,81.0,Hired,2025-10-04,0,1
+378,106,Candidate_0378,2025-05-25,Indeed,70.0,Offered,,1,0
+379,108,Candidate_0379,2025-08-27,Indeed,99.0,Rejected,,0,0
+380,104,Candidate_0380,2025-07-09,Company Website,55.0,Applied,,0,0
+381,103,Candidate_0381,2025-01-09,Referral,54.0,Rejected,,0,0
+382,105,Candidate_0382,2025-03-20,Naukri,58.0,Shortlisted,,0,0
+383,104,Candidate_0383,2025-09-13,Indeed,34.0,Rejected,,0,0
+384,108,Candidate_0384,2025-09-09,Company Website,59.0,Rejected,,0,0
+385,103,Candidate_0385,2025-10-07,LinkedIn,55.0,Rejected,,0,0
+386,101,Candidate_0386,2025-02-08,Referral,70.0,Hired,2025-02-26,1,1
+387,104,Candidate_0387,2025-02-04,Naukri,73.0,Applied,,0,0
+388,108,Candidate_0388,2025-07-11,Referral,98.0,Hired,2025-08-28,1,1
+389,107,Candidate_0389,2025-01-07,LinkedIn,83.0,Hired,2025-02-12,1,1
+390,107,Candidate_0390,2025-04-02,Company Website,58.0,Applied,,0,0
+391,104,Candidate_0391,2025-04-09,Indeed,53.0,Interview,,0,0
+392,107,Candidate_0392,2025-02-10,Company Website,75.0,Interview,,0,0
+393,104,Candidate_0393,2025-06-03,LinkedIn,46.0,Rejected,,0,0
+394,102,Candidate_0394,2025-07-27,LinkedIn,97.0,Hired,2025-09-23,1,1
+395,102,Candidate_0395,2025-09-13,LinkedIn,86.0,Hired,2025-11-06,0,1
+396,101,Candidate_0396,2025-04-28,Referral,60.0,Rejected,,0,0
+397,105,Candidate_0397,2025-01-24,Naukri,40.0,Rejected,,0,0
+398,101,Candidate_0398,2025-04-02,Naukri,89.0,Interview,,0,0
+399,103,Candidate_0399,2025-07-23,Company Website,66.0,Interview,,0,0
+400,107,Candidate_0400,2025-10-04,LinkedIn,87.0,Hired,2025-12-11,1,1
+401,106,Candidate_0401,2025-01-28,LinkedIn,42.0,Shortlisted,,0,0
+402,106,Candidate_0402,2025-07-23,Indeed,58.0,Interview,,0,0
+403,108,Candidate_0403,2025-09-09,Referral,68.0,Offered,,1,0
+404,107,Candidate_0404,2025-02-13,LinkedIn,68.0,Interview,,0,0
+405,102,Candidate_0405,2025-05-18,Company Website,60.0,Rejected,,0,0
+406,107,Candidate_0406,2025-06-12,Indeed,77.0,Shortlisted,,0,0
+407,108,Candidate_0407,2025-07-04,LinkedIn,50.0,Applied,,0,0
+408,103,Candidate_0408,2025-08-09,LinkedIn,65.0,Offered,,1,0
+409,106,Candidate_0409,2025-10-11,Referral,69.0,Offered,,1,0
+410,107,Candidate_0410,2025-07-18,Company Website,76.0,Hired,2025-10-01,1,1
+411,103,Candidate_0411,2025-07-14,Referral,79.0,Interview,,0,0
+412,103,Candidate_0412,2025-02-02,Referral,50.0,Interview,,0,0
+413,102,Candidate_0413,2025-07-04,Referral,43.0,Interview,,0,0
+414,104,Candidate_0414,2025-08-23,Indeed,88.0,Interview,,0,0
+415,107,Candidate_0415,2025-06-18,Naukri,73.0,Interview,,0,0
+416,103,Candidate_0416,2025-06-03,Referral,56.0,Rejected,,0,0
+417,106,Candidate_0417,2025-04-01,Referral,92.0,Rejected,,0,0
+418,104,Candidate_0418,2025-06-16,Indeed,69.0,Rejected,,0,0
+419,102,Candidate_0419,2025-10-16,Naukri,86.0,Rejected,,0,0
+420,101,Candidate_0420,2025-08-25,Indeed,69.0,Shortlisted,,0,0
+421,102,Candidate_0421,2025-07-29,Indeed,99.0,Shortlisted,,0,0
+422,104,Candidate_0422,2025-05-10,LinkedIn,96.0,Hired,2025-06-21,1,1
+423,108,Candidate_0423,2025-10-26,Referral,64.0,Rejected,,0,0
+424,101,Candidate_0424,2025-07-04,LinkedIn,83.0,Hired,2025-08-31,1,1
+425,104,Candidate_0425,2025-07-01,Referral,78.0,Hired,2025-08-29,0,1
+426,106,Candidate_0426,2025-08-09,Company Website,89.0,Shortlisted,,0,0
+427,104,Candidate_0427,2025-08-17,Naukri,52.0,Rejected,,0,0
+428,103,Candidate_0428,2025-06-26,Referral,78.0,Offered,,0,0
+429,102,Candidate_0429,2025-03-01,Indeed,84.0,Hired,2025-04-07,1,1
+430,104,Candidate_0430,2025-09-24,Referral,39.0,Rejected,,0,0
+431,106,Candidate_0431,2025-02-04,LinkedIn,49.0,Rejected,,0,0
+432,106,Candidate_0432,2025-02-25,Company Website,35.0,Shortlisted,,0,0
+433,103,Candidate_0433,2025-10-10,Company Website,63.0,Rejected,,0,0
+434,107,Candidate_0434,2025-04-05,Naukri,79.0,Hired,2025-04-24,0,1
+435,108,Candidate_0435,2025-08-08,LinkedIn,92.0,Hired,2025-09-12,1,1
+436,103,Candidate_0436,2025-07-07,Referral,69.0,Interview,,0,0
+437,106,Candidate_0437,2025-07-18,Referral,94.0,Hired,2025-08-27,1,1
+438,105,Candidate_0438,2025-02-13,Indeed,45.0,Interview,,0,0
+439,102,Candidate_0439,2025-04-04,Referral,40.0,Shortlisted,,0,0
+440,107,Candidate_0440,2025-03-12,Naukri,67.0,Interview,,0,0
+441,103,Candidate_0441,2025-10-12,Indeed,74.0,Interview,,0,0
+442,108,Candidate_0442,2025-01-28,Company Website,67.0,Rejected,,0,0
+443,104,Candidate_0443,2025-07-16,Referral,34.0,Rejected,,0,0
+444,108,Candidate_0444,2025-08-01,LinkedIn,66.0,Interview,,0,0
+445,101,Candidate_0445,2025-04-23,Indeed,47.0,Interview,,0,0
+446,103,Candidate_0446,2025-08-23,Naukri,78.0,Rejected,,0,0
+447,102,Candidate_0447,2025-10-21,Naukri,73.0,Rejected,,0,0
+448,101,Candidate_0448,2025-08-14,Company Website,52.0,Rejected,,0,0
+449,105,Candidate_0449,2025-01-17,Referral,59.0,Interview,,0,0
+450,102,Candidate_0450,2025-05-02,Indeed,51.0,Rejected,,0,0
+451,107,Candidate_0451,2025-03-26,LinkedIn,66.0,Rejected,,0,0
+452,106,Candidate_0452,2025-09-30,Indeed,83.0,Offered,,1,0
+453,105,Candidate_0453,2025-09-21,Company Website,52.0,Rejected,,0,0
+454,107,Candidate_0454,2025-01-31,Company Website,76.0,Rejected,,0,0
+455,104,Candidate_0455,2025-03-16,Referral,59.0,Rejected,,0,0
+456,108,Candidate_0456,2025-03-14,Referral,55.0,Interview,,0,0
+457,108,Candidate_0457,2025-02-08,Referral,66.0,Rejected,,0,0
+458,105,Candidate_0458,2025-07-08,LinkedIn,51.0,Rejected,,0,0
+459,102,Candidate_0459,2025-08-23,Naukri,59.0,Rejected,,0,0
+460,107,Candidate_0460,2025-04-22,Indeed,48.0,Rejected,,0,0
+461,106,Candidate_0461,2025-05-26,Referral,99.0,Hired,2025-08-06,0,1
+462,101,Candidate_0462,2025-01-24,LinkedIn,68.0,Rejected,,0,0
+463,102,Candidate_0463,2025-03-22,Referral,56.0,Applied,,0,0
+464,104,Candidate_0464,2025-03-09,LinkedIn,71.0,Interview,,0,0
+465,106,Candidate_0465,2025-05-09,LinkedIn,66.0,Hired,2025-06-06,1,1
+466,105,Candidate_0466,2025-04-30,LinkedIn,64.0,Applied,,0,0
+467,101,Candidate_0467,2025-04-20,Company Website,77.0,Shortlisted,,0,0
+468,108,Candidate_0468,2025-01-05,Referral,80.0,Interview,,0,0
+469,103,Candidate_0469,2025-09-02,LinkedIn,59.0,Offered,,1,0
+470,106,Candidate_0470,2025-06-03,Company Website,58.0,Rejected,,0,0
+471,103,Candidate_0471,2025-02-05,Company Website,63.0,Applied,,0,0
+472,108,Candidate_0472,2025-06-29,Referral,31.0,Rejected,,0,0
+473,108,Candidate_0473,2025-04-22,LinkedIn,43.0,Applied,,0,0
+474,107,Candidate_0474,2025-06-29,Company Website,89.0,Interview,,0,0
+475,105,Candidate_0475,2025-02-13,Indeed,94.0,Hired,2025-04-10,0,1
+476,101,Candidate_0476,2025-06-04,Referral,64.0,Rejected,,0,0
+477,105,Candidate_0477,2025-01-28,Referral,77.0,Rejected,,0,0
+478,107,Candidate_0478,2025-02-27,LinkedIn,72.0,Hired,2025-04-19,0,1
+479,106,Candidate_0479,2025-03-09,Indeed,99.0,Rejected,,0,0
+480,103,Candidate_0480,2025-08-30,LinkedIn,85.0,Hired,2025-10-24,1,1
+481,104,Candidate_0481,2025-01-21,Naukri,65.0,Rejected,,0,0
+482,105,Candidate_0482,2025-09-14,Naukri,52.0,Hired,2025-10-07,1,1
+483,103,Candidate_0483,2025-05-23,Company Website,42.0,Applied,,0,0
+484,103,Candidate_0484,2025-10-02,LinkedIn,71.0,Offered,,1,0
+485,107,Candidate_0485,2025-05-03,Referral,55.0,Applied,,0,0
+486,102,Candidate_0486,2025-08-21,Company Website,45.0,Applied,,0,0
+487,102,Candidate_0487,2025-01-07,Referral,57.0,Rejected,,0,0
+488,106,Candidate_0488,2025-09-25,Company Website,50.0,Rejected,,0,0
+489,106,Candidate_0489,2025-03-06,LinkedIn,94.0,Rejected,,0,0
+490,101,Candidate_0490,2025-06-21,Indeed,82.0,Interview,,0,0
+491,102,Candidate_0491,2025-09-12,Naukri,67.0,Interview,,0,0
+492,103,Candidate_0492,2025-07-08,LinkedIn,91.0,Hired,2025-09-07,1,1
+493,101,Candidate_0493,2025-01-23,LinkedIn,69.0,Applied,,0,0
+494,108,Candidate_0494,2025-07-06,LinkedIn,54.0,Shortlisted,,0,0
+495,107,Candidate_0495,2025-04-25,Indeed,92.0,Offered,,1,0
+496,102,Candidate_0496,2025-10-20,Company Website,76.0,Offered,,1,0
+497,101,Candidate_0497,2025-07-25,Indeed,51.0,Rejected,,0,0
+498,106,Candidate_0498,2025-02-14,Company Website,64.0,Applied,,0,0
+499,105,Candidate_0499,2025-10-16,Referral,53.0,Rejected,,0,0
+500,106,Candidate_0500,2025-09-10,Naukri,45.0,Rejected,,0,0
+501,104,Candidate_0501,2025-03-19,Naukri,82.0,Offered,,1,0
+502,101,Candidate_0502,2025-06-21,Indeed,98.0,Hired,2025-08-24,1,1
+503,104,Candidate_0503,2025-08-03,Company Website,45.0,Applied,,0,0
+504,105,Candidate_0504,2025-02-17,Naukri,77.0,Shortlisted,,0,0
+505,107,Candidate_0505,2025-07-10,LinkedIn,57.0,Rejected,,0,0
+506,103,Candidate_0506,2025-07-21,Company Website,60.0,Rejected,,0,0
+507,104,Candidate_0507,2025-05-30,Indeed,58.0,Interview,,0,0
+508,106,Candidate_0508,2025-08-20,Company Website,54.0,Applied,,0,0
+509,103,Candidate_0509,2025-10-27,Referral,68.0,Shortlisted,,0,0
+510,108,Candidate_0510,2025-06-10,Company Website,54.0,Rejected,,0,0
+511,108,Candidate_0511,2025-06-07,Company Website,72.0,Rejected,,0,0
+512,105,Candidate_0512,2025-01-21,LinkedIn,67.0,Rejected,,0,0
+513,104,Candidate_0513,2025-07-02,Indeed,64.0,Applied,,0,0
+514,105,Candidate_0514,2025-03-31,Naukri,53.0,Offered,,0,0
+515,104,Candidate_0515,2025-02-18,LinkedIn,58.0,Rejected,,0,0
+516,101,Candidate_0516,2025-02-01,Company Website,80.0,Rejected,,0,0
+517,107,Candidate_0517,2025-07-10,Naukri,76.0,Rejected,,0,0
+518,105,Candidate_0518,2025-02-08,Referral,52.0,Applied,,0,0
+519,103,Candidate_0519,2025-02-17,LinkedIn,69.0,Rejected,,0,0
+520,101,Candidate_0520,2025-08-25,Referral,80.0,Rejected,,0,0
+521,108,Candidate_0521,2025-01-16,Company Website,41.0,Hired,2025-02-16,1,1
+522,108,Candidate_0522,2025-03-18,Indeed,76.0,Hired,2025-05-16,1,1
+523,108,Candidate_0523,2025-02-01,Company Website,57.0,Offered,,1,0
+524,104,Candidate_0524,2025-10-06,Indeed,77.0,Rejected,,0,0
+525,108,Candidate_0525,2025-10-06,Naukri,55.0,Interview,,0,0
+526,106,Candidate_0526,2025-07-18,Naukri,39.0,Applied,,0,0
+527,104,Candidate_0527,2025-01-16,Referral,41.0,Rejected,,0,0
+528,106,Candidate_0528,2025-10-27,Company Website,68.0,Rejected,,0,0
+529,104,Candidate_0529,2025-05-17,LinkedIn,72.0,Rejected,,0,0
+530,104,Candidate_0530,2025-10-22,Company Website,53.0,Rejected,,0,0
+531,103,Candidate_0531,2025-05-02,Indeed,78.0,Rejected,,0,0
+532,101,Candidate_0532,2025-06-30,Company Website,41.0,Rejected,,0,0
+533,108,Candidate_0533,2025-10-05,LinkedIn,66.0,Offered,,1,0
+534,104,Candidate_0534,2025-01-11,Naukri,48.0,Applied,,0,0
+535,104,Candidate_0535,2025-03-08,Indeed,57.0,Shortlisted,,0,0
+536,101,Candidate_0536,2025-01-12,LinkedIn,68.0,Hired,2025-03-20,0,1
+537,106,Candidate_0537,2025-02-07,Naukri,54.0,Rejected,,0,0
+538,102,Candidate_0538,2025-06-22,Company Website,61.0,Shortlisted,,0,0
+539,107,Candidate_0539,2025-09-07,Naukri,84.0,Interview,,0,0
+540,106,Candidate_0540,2025-04-25,Indeed,58.0,Rejected,,0,0
+541,105,Candidate_0541,2025-03-07,Naukri,81.0,Applied,,0,0
+542,107,Candidate_0542,2025-10-18,Company Website,49.0,Rejected,,0,0
+543,102,Candidate_0543,2025-09-12,Indeed,76.0,Hired,2025-10-22,1,1
+544,102,Candidate_0544,2025-06-21,LinkedIn,91.0,Interview,,0,0
+545,106,Candidate_0545,2025-05-12,Referral,28.0,Rejected,,0,0
+546,108,Candidate_0546,2025-08-03,Referral,55.0,Rejected,,0,0
+547,106,Candidate_0547,2025-10-07,Naukri,77.0,Rejected,,0,0
+548,104,Candidate_0548,2025-03-25,Indeed,64.0,Rejected,,0,0
+549,101,Candidate_0549,2025-06-13,Indeed,73.0,Shortlisted,,0,0
+550,103,Candidate_0550,2025-07-12,LinkedIn,58.0,Applied,,0,0
+551,106,Candidate_0551,2025-09-05,Company Website,69.0,Interview,,0,0
+552,107,Candidate_0552,2025-03-22,Referral,65.0,Interview,,0,0
+553,105,Candidate_0553,2025-05-25,Referral,86.0,Shortlisted,,0,0
+554,108,Candidate_0554,2025-03-20,LinkedIn,72.0,Applied,,0,0
+555,105,Candidate_0555,2025-09-03,Company Website,73.0,Applied,,0,0
+556,105,Candidate_0556,2025-02-11,Referral,61.0,Applied,,0,0
+557,108,Candidate_0557,2025-09-08,Naukri,60.0,Interview,,0,0
+558,107,Candidate_0558,2025-04-05,Referral,61.0,Offered,,1,0
+559,108,Candidate_0559,2025-08-27,LinkedIn,74.0,Rejected,,0,0
+560,103,Candidate_0560,2025-02-19,Referral,61.0,Interview,,0,0
+561,104,Candidate_0561,2025-10-11,Referral,72.0,Interview,,0,0
+562,108,Candidate_0562,2025-10-21,Referral,99.0,Offered,,0,0
+563,101,Candidate_0563,2025-09-15,Naukri,81.0,Offered,,1,0
+564,108,Candidate_0564,2025-03-30,Company Website,62.0,Shortlisted,,0,0
+565,104,Candidate_0565,2025-03-06,Referral,87.0,Shortlisted,,0,0
+566,104,Candidate_0566,2025-03-17,LinkedIn,61.0,Interview,,0,0
+567,102,Candidate_0567,2025-07-18,Naukri,35.0,Rejected,,0,0
+568,108,Candidate_0568,2025-01-07,Referral,51.0,Rejected,,0,0
+569,102,Candidate_0569,2025-08-01,LinkedIn,38.0,Rejected,,0,0
+570,102,Candidate_0570,2025-10-16,Indeed,62.0,Rejected,,0,0
+571,107,Candidate_0571,2025-05-16,Referral,68.0,Offered,,1,0
+572,105,Candidate_0572,2025-07-26,LinkedIn,94.0,Hired,2025-09-07,1,1
+573,106,Candidate_0573,2025-05-02,Indeed,73.0,Interview,,0,0
+574,101,Candidate_0574,2025-06-22,Referral,64.0,Interview,,0,0
+575,102,Candidate_0575,2025-04-27,Indeed,81.0,Rejected,,0,0
+576,105,Candidate_0576,2025-08-02,Referral,32.0,Applied,,0,0
+577,104,Candidate_0577,2025-07-28,LinkedIn,71.0,Rejected,,0,0
+578,103,Candidate_0578,2025-02-03,Naukri,80.0,Offered,,0,0
+579,101,Candidate_0579,2025-03-30,Company Website,44.0,Rejected,,0,0
+580,101,Candidate_0580,2025-08-22,Indeed,86.0,Interview,,0,0
+581,106,Candidate_0581,2025-08-26,LinkedIn,73.0,Hired,2025-10-26,1,1
+582,108,Candidate_0582,2025-08-17,Naukri,61.0,Rejected,,0,0
+583,106,Candidate_0583,2025-06-26,LinkedIn,78.0,Rejected,,0,0
+584,105,Candidate_0584,2025-01-15,Naukri,99.0,Shortlisted,,0,0
+585,104,Candidate_0585,2025-04-24,Referral,70.0,Hired,2025-06-22,1,1
+586,101,Candidate_0586,2025-08-31,LinkedIn,71.0,Hired,2025-11-08,1,1
+587,105,Candidate_0587,2025-05-21,Referral,60.0,Offered,,1,0
+588,108,Candidate_0588,2025-06-04,Naukri,54.0,Rejected,,0,0
+589,102,Candidate_0589,2025-01-04,Naukri,81.0,Hired,2025-02-26,1,1
+590,105,Candidate_0590,2025-02-25,Indeed,54.0,Interview,,0,0
+591,105,Candidate_0591,2025-05-14,Indeed,69.0,Rejected,,0,0
+592,104,Candidate_0592,2025-03-18,Naukri,60.0,Interview,,0,0
+593,107,Candidate_0593,2025-06-13,Indeed,75.0,Hired,2025-08-01,1,1
+594,107,Candidate_0594,2025-07-27,Naukri,73.0,Applied,,0,0
+595,104,Candidate_0595,2025-06-25,Referral,84.0,Interview,,0,0
+596,106,Candidate_0596,2025-09-17,Naukri,59.0,Shortlisted,,0,0
+597,103,Candidate_0597,2025-05-31,Indeed,63.0,Shortlisted,,0,0
+598,103,Candidate_0598,2025-06-21,Company Website,52.0,Shortlisted,,0,0
+599,105,Candidate_0599,2025-08-04,Naukri,60.0,Interview,,0,0
+600,105,Candidate_0600,2025-08-26,Naukri,74.0,Interview,,0,0
+3,104,Candidate_0003,2025-04-30,Company Website,78.0,Applied,,0,0
